@@ -16,7 +16,7 @@ The portfolio demonstrates reproducible data analysis, business reporting, dashb
 | Project Link | Area | Project Description | 
 |---|---|---|
 |[E-commerce Case Study](https://github.com/Jeddalo/JedSQL/blob/main/E-Commerce%20Project.md) | Data Exploration, Funnel Analysis | This project is an end-to-end- SQL data analytics project using real world e-commerce data to help the business derive actionable insights.
-|[Medical-Appointment-No-Show-Analysis](https://github.com/Jeddalo/JedSQL/blob/main/Medical-Appointment-No-Shows-Projects.md) | Health Analysis, Advanced Analytical technique(CTEs| A comprehensive workflow where i turned raw appointment data into actionable analytics
+|[Medical-Appointment-No-Show-Analysis](https://github.com/Jeddalo/JedSQL/blob/main/Medical-Appointment-No-Shows-Projects.md) | Health Analysis, Advanced Analytical technique(CTEs)| A comprehensive workflow where i turned raw appointment data into actionable analytics
 
 ***
 
